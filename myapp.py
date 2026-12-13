@@ -6,3 +6,4 @@ print("Script executed successfully.")
 print("End of script.")
 
 print("Script finished.")
+print("All done.")
